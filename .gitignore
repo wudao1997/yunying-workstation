@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+.cache/
+reports/
+release/
+user_data/
+models/
+third_party/
+desktop/vendor/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key

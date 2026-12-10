@@ -1,0 +1,21 @@
+{
+  "name": "yunying-workstation",
+  "version": "0.5.3",
+  "private": true,
+  "description": "云映本地人像驱动工作台",
+  "main": "desktop/zhujincheng.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:xmax": "node scripts/dabaoxmax.cjs",
+    "sync:desktop": "node scripts/tongbuzhuomian.cjs",
+    "package": "npm run build:xmax && node scripts/dabaogongzuotai.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.5.0",
+    "esbuild": "0.25.12"
+  },
+  "dependencies": {
+    "@xmaxai/web-sdk": "1.1.5"
+  },
+  "overrides": {"fast-xml-parser":"5.12.1"}
+}
